@@ -13,6 +13,7 @@ set=(gnome)
 
 name=alacarte
 version=3.58.0
+release=2
 source=($url/-/archive/$version/$name-$version.tar.bz2)
 
 prepare() {
