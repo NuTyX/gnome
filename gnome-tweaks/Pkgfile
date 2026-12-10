@@ -14,7 +14,7 @@ set=(gnome)
 
 name=gnome-tweaks
 version=49.0
-release=2
+release=3
 
 source=(https://gitlab.gnome.org/GNOME/gnome-tweaks/-/archive/$version/$name-$version.tar.bz2)
 
