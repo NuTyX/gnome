@@ -20,6 +20,17 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/showtime/__pycache__/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/showtime/main.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/showtime/mpris.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/showtime/play.py
+drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/showtime/util/
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/showtime/util/__init__.py (EMPTY)
+drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/showtime/util/__pycache__/
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/showtime/util/__pycache__/__init__.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/showtime/util/__pycache__/__init__.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/showtime/util/__pycache__/connection.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/showtime/util/__pycache__/connection.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/showtime/util/__pycache__/source.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/showtime/util/__pycache__/source.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/showtime/util/connection.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/showtime/util/source.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/showtime/utils.py
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/showtime/widgets/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/showtime/widgets/__init__.py (EMPTY)
