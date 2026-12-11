@@ -128,6 +128,22 @@ drwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/component
 -rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/components/task-7.ics
 -rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/components/task-8.ics
 -rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/components/task-9.ics
+drwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/data/
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/camel-test.gpg.pub
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/camel-test.gpg.sec
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/charset-gb2312.0.in
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/charset-gb2312.0.out
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/charset-iso-2022-jp.0.in
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/charset-iso-2022-jp.0.out
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/crlf-1.in
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/crlf-1.out
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/gendoc.pl
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/genline.pl
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/getaddr.pl
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/html.0.in
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/html.0.out
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/html.1.in
+-rw-r--r--	root/root	usr/libexec/evolution-data-server/installed-tests/data/html.1.out
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/e-source-registry-test
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/libedataserver-test
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-book-cache-create-cursor
@@ -166,6 +182,7 @@ drwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/component
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-book-client-view-operations
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-book-client-write-write
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-book-meta-backend
+-rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-cal-backend-file
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-cal-backend-sexp
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-cal-cache-getters
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-cal-cache-intervals
@@ -196,6 +213,7 @@ drwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/component
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-camel-folder-thread
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-camel-hostname
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-camel-maildir-flags
+-rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-camel-mime-filter-basic
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-camel-mime-filter-canon
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-camel-mime-filter-crlf
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-camel-mime-filter-tohtml
@@ -207,6 +225,7 @@ drwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/component
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-camel-quoted-printable
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-camel-references
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-camel-rfc2047
+-rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-camel-sasl-ntlm
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-camel-search-split
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-camel-store-search
 -rwxr-xr-x	root/root	usr/libexec/evolution-data-server/installed-tests/test-camel-text-index
@@ -410,6 +429,7 @@ drwxr-xr-x	root/root	usr/share/installed-tests/evolution-data-server/
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-book-client-view-operations.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-book-client-write-write.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-book-meta-backend.test
+-rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-cal-backend-file.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-cal-backend-sexp.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-cal-cache-getters.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-cal-cache-intervals.test
@@ -440,6 +460,7 @@ drwxr-xr-x	root/root	usr/share/installed-tests/evolution-data-server/
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-camel-folder-thread.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-camel-hostname.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-camel-maildir-flags.test
+-rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-camel-mime-filter-basic.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-camel-mime-filter-canon.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-camel-mime-filter-crlf.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-camel-mime-filter-tohtml.test
@@ -451,6 +472,7 @@ drwxr-xr-x	root/root	usr/share/installed-tests/evolution-data-server/
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-camel-quoted-printable.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-camel-references.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-camel-rfc2047.test
+-rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-camel-sasl-ntlm.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-camel-search-split.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-camel-store-search.test
 -rw-r--r--	root/root	usr/share/installed-tests/evolution-data-server/test-camel-text-index.test
