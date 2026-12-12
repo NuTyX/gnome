@@ -3,8 +3,8 @@ url="https://gitlab.gnome.org/World/gedit/gedit-plugins"
 
 license="GPL2"
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Jayce,Fanch,Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Jayce,Fanch,Tnut"
 
 makedepends=(git gedit vte libgit2-glib)
 run=(gsettings-desktop-schemas desktop-file-utils gtk-update-icon-cache)
@@ -13,7 +13,7 @@ set=(gnome)
 
 name=gedit-plugins
 version=50.0
-release=2
+release=3
 
 source=(https://gitlab.gnome.org/World/gedit/gedit-plugins.git)
 
