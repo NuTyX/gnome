@@ -22,6 +22,7 @@ drwxr-xr-x	root/root	usr/include/evince/3.0/libdocument/
 -rw-r--r--	root/root	usr/include/evince/3.0/libdocument/ev-document-misc.h
 -rw-r--r--	root/root	usr/include/evince/3.0/libdocument/ev-document-print.h
 -rw-r--r--	root/root	usr/include/evince/3.0/libdocument/ev-document-security.h
+-rw-r--r--	root/root	usr/include/evince/3.0/libdocument/ev-document-structure.h
 -rw-r--r--	root/root	usr/include/evince/3.0/libdocument/ev-document-text.h
 -rw-r--r--	root/root	usr/include/evince/3.0/libdocument/ev-document-transition.h
 -rw-r--r--	root/root	usr/include/evince/3.0/libdocument/ev-document-type-builtins.h
@@ -42,6 +43,7 @@ drwxr-xr-x	root/root	usr/include/evince/3.0/libdocument/
 -rw-r--r--	root/root	usr/include/evince/3.0/libdocument/ev-portal.h
 -rw-r--r--	root/root	usr/include/evince/3.0/libdocument/ev-render-context.h
 -rw-r--r--	root/root	usr/include/evince/3.0/libdocument/ev-selection.h
+-rw-r--r--	root/root	usr/include/evince/3.0/libdocument/ev-structure-element.h
 -rw-r--r--	root/root	usr/include/evince/3.0/libdocument/ev-transition-effect.h
 -rw-r--r--	root/root	usr/include/evince/3.0/libdocument/ev-version.h
 drwxr-xr-x	root/root	usr/include/evince/3.0/libview/
