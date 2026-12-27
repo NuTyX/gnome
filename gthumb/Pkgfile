@@ -12,6 +12,7 @@ makedepends=(dconf gsettings-desktop-schemas gstreamer-plugins-base libjxl
 
 name=gthumb
 version=4.0.3
+release=2
 
 source=(https://gitlab.gnome.org/GNOME/gthumb/-/archive/$version/$name-$version.tar.gz)
 
