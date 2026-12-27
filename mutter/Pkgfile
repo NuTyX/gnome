@@ -16,6 +16,7 @@ set=(gnome-base gnome)
 
 name=mutter
 version=51.2
+release=2
 
 PKGMK_MESON_OPTIONS="-Dbash_completion=false \
 -Dtests=disabled"
